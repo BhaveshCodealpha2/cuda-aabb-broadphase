@@ -1,0 +1,8 @@
+﻿build/
+*.nsys-rep
+*.ncu-rep
+*.obj
+*.exp
+*.lib
+bench/
+*.exe
