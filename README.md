@@ -21,6 +21,7 @@ This is a standalone C++17 + CUDA benchmark that compares 3D Axis‑Aligned Boun
 Built on an HP HyperX Omen 15 (RTX 5060) using Visual Studio 2026 Developer Command Prompt (`x64`) with `-Xcompiler /Zc:preprocessor` required for CUDA/Thrust headers:
 
 ```cmd
+cd /d D:\cuda-aabb-broadphase
 nvcc -O3 -std=c++17 -Xcompiler /Zc:preprocessor -I"D:\cuda-aabb-broadphase\include" src\main.cpp src\cpu_reference.cpp src\naive_kernel.cu src\grid_broadphase.cu -o bench\aabb_grid.exe
 bench\aabb_grid.exe
 
